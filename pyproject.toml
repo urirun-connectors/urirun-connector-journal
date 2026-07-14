@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "urirun-connector-journal"
+version = "0.1.0"
+description = "Maszynowa obserwacja runtime: log URI-procesów (ok vs efekt + prowieniencja) + analiza anomalii"
+requires-python = ">=3.10"
+dependencies = ["urirun"]
+[project.entry-points."urirun.bindings"]
+journal = "urirun_connector_journal.core:urirun_bindings"
+[tool.setuptools]
+packages = ["urirun_connector_journal"]

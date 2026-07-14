@@ -1,0 +1,2 @@
+[urirun.bindings]
+journal = urirun_connector_journal.core:urirun_bindings
